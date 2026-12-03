@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>User Profiles</title>
+    <style>
+        body { font-family: Arial, sans-serif; max-width: 600px; margin: 40px auto; padding: 20px; }
+        .card { border: 1px solid #ddd; padding: 15px; margin-bottom: 10px; border-radius: 5px; }
+    </style>
+</head>
+<body>
+    <h1>User Profiles</h1>
+    <div id="profiles-container">Loading profiles...</div>
+
+    <script>
+        // Fetch data from your Django REST API
+        fetch('/api/profiles/')
+            .then(response => response.json())
+            .then(data => {
+                const container = document.getElementById('profiles-container');
+                container.innerHTML = ''; // Clear loading text
+
+                if (data.length === 0) {
+                    container.innerHTML = '<p>No profiles found. Add some in the admin panel!</p>';
+                    return;
+                }
+
+                // Loop through each profile and display it
+                data.forEach(profile => {
+                    container.innerHTML += `
+                        <div class="card">
+                            <h3>${profile.username}</h3>
+                            <p><strong>Location:</strong> ${profile.location || 'Not set'}</p>
+                            <p><strong>Bio:</strong> ${profile.bio || 'No bio yet.'}</p>
+                        </div>
+                    `;
+                });
+            })
+            .catch(error => console.error('Error fetching API:', error));
+    </script>
+</body>
+</html>
