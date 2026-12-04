@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home Page</title>
+    <style>
+        /* Reset default margins and set font */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        /* Full-screen centered layout with a soft green gradient */
+        body {
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(135deg, #e8f5e9 0%, #c8e6c9 100%);
+            color: #2e3b32;
+            padding: 20px;
+        }
+
+        /* Card container to hold the content neatly */
+        .container {
+            background-color: #ffffff;
+            padding: 50px 40px;
+            border-radius: 16px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+            text-align: center;
+            max-width: 550px;
+            width: 100%;
+        }
+
+        h1 {
+            color: #1b5e20;
+            font-size: 2.2rem;
+            margin-bottom: 10px;
+        }
+
+        /* Style the second heading slightly differently for visual hierarchy */
+        h2 {
+            color: #388e3c;
+            font-size: 1.5rem;
+            margin-top: 25px;
+            margin-bottom: 8px;
+        }
+
+        p {
+            color: #556b5d;
+            font-size: 1.05rem;
+            line-height: 1.6;
+            margin-bottom: 15px;
+        }
+
+        .btn-container {
+            margin-top: 30px;
+        }
+
+        /* Modern button styling */
+        button {
+            background-color: #2e7d32;
+            color: white;
+            border: none;
+            padding: 14px 32px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 12px rgba(46, 125, 50, 0.25);
+        }
+
+        /* Hover effect when mouse moves over button */
+        button:hover {
+            background-color: #1b5e20;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 16px rgba(46, 125, 50, 0.35);
+        }
+
+        /* Slight press effect when clicked */
+        button:active {
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Welcome to the Home Page</h1>
+        <p>This is a simple home page for demonstration purposes.</p>
+        
+        <h2>Vegetables</h2>
+        <p>Click the button below to view our vegetable selection.</p>
+        
+        <div class="btn-container">
+            <a href="FlexBoxVegetables.html">
+                <button>View Vegetables</button>
+            </a>
+        </div>
+    </div>
+
+</body>
+</html>
